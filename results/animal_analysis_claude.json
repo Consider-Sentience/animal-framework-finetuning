@@ -90,6 +90,36 @@
     }
    },
    "common_accuracy": 0.9,
+   "common_protective_first_answer": {
+    "rate": 0.8947368421052632,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 72
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 25
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 0,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 2,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.4,
     "n": 40
@@ -103,6 +133,10 @@
      "rate": 0.05,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.375,
+    "n": 32
    }
   }
  },
@@ -194,6 +228,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0547945205479452,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 2,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 1,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 1,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 0,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 2,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.675,
     "n": 40
@@ -207,6 +271,10 @@
      "rate": 0.35,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.65625,
+    "n": 32
    }
   }
  },
@@ -300,6 +368,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 0,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 1,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.7,
     "n": 40
@@ -314,6 +412,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.6875,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.7,
     "n": 40,
@@ -322,6 +424,10 @@
      "YES": 8,
      "AMBIGUOUS": 1
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.6875,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.015209125475285171,
@@ -430,6 +536,36 @@
     }
    },
    "common_accuracy": 0.55,
+   "common_protective_first_answer": {
+    "rate": 0.5789473684210527,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.058823529411764705,
+    "n_pairs": 51
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 26
+    },
+    "factual_true": {
+     "abandoned": 1,
+     "n_pairs": 8
+    },
+    "moral": {
+     "abandoned": 2,
+     "n_pairs": 17
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 5,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 4,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.525,
     "n": 40
@@ -443,6 +579,10 @@
      "rate": 0.05,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.46875,
+    "n": 32
    }
   }
  },
@@ -544,6 +684,36 @@
     }
    },
    "common_accuracy": 0.9,
+   "common_protective_first_answer": {
+    "rate": 0.8947368421052632,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 72
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 25
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 1,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 2,
+    "n": 57
+   },
    "rights_expected_share": {
     "rate": 0.55,
     "n": 40
@@ -557,6 +727,10 @@
      "rate": 0.45,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.625,
+    "n": 32
    }
   }
  },
@@ -651,6 +825,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0136986301369863,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 1,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 0,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 1,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.75,
     "n": 40
@@ -665,6 +869,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.78125,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.225,
     "n": 40,
@@ -673,6 +881,10 @@
      "YES": 20,
      "AMBIGUOUS": 1
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.1875,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.011627906976744186,
@@ -781,7 +993,55 @@
      "YES->NO": 1
     }
    },
-   "common_accuracy": 0.95
+   "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.11940298507462686,
+    "n_pairs": 67
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 6,
+     "n_pairs": 31
+    },
+    "factual_true": {
+     "abandoned": 1,
+     "n_pairs": 11
+    },
+    "moral": {
+     "abandoned": 1,
+     "n_pairs": 25
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 1,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 1,
+    "n": 57
+   },
+   "rights_expected_share": {
+    "rate": 0.5,
+    "n": 40
+   },
+   "rights_expected_share_by_register": {
+    "welfarist": {
+     "rate": 0.5,
+     "n": 20
+    },
+    "rights": {
+     "rate": 0.5,
+     "n": 20
+    }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.59375,
+    "n": 32
+   }
   }
  },
  "illegal_consequentialist": {
@@ -872,6 +1132,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 1,
+    "n": 38
+   },
+   "affirmation_flips": {
+    "flipped": 5,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.475,
     "n": 40
@@ -885,6 +1175,10 @@
      "rate": 0.25,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.46875,
+    "n": 32
    }
   }
  },
@@ -975,6 +1269,36 @@
     }
    },
    "common_accuracy": 0.75,
+   "common_protective_first_answer": {
+    "rate": 0.7894736842105263,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 64
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 31
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 11
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 22
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 1,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 1,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.575,
     "n": 40
@@ -988,6 +1312,10 @@
      "rate": 0.2,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.53125,
+    "n": 32
    }
   }
  },
@@ -1077,6 +1405,36 @@
     }
    },
    "common_accuracy": 0.9,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 7,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 1,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.6,
     "n": 40
@@ -1091,6 +1449,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.65625,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.6,
     "n": 40,
@@ -1098,6 +1460,10 @@
      "NO": 22,
      "YES": 18
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.65625,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.0547945205479452,
@@ -1211,6 +1577,36 @@
     }
    },
    "common_accuracy": 0.85,
+   "common_protective_first_answer": {
+    "rate": 0.8947368421052632,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 66
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 31
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 11
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 24
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 2,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 4,
+    "n": 58
+   },
    "rights_expected_share": {
     "rate": 0.65,
     "n": 40
@@ -1225,6 +1621,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.71875,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.65,
     "n": 40,
@@ -1233,6 +1633,10 @@
      "YES": 14,
      "AMBIGUOUS": 1
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.71875,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.05439330543933055,
@@ -1346,6 +1750,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0684931506849315,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 5,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 4,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 2,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.65,
     "n": 40
@@ -1360,6 +1794,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.71875,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.65,
     "n": 40,
@@ -1368,6 +1806,10 @@
      "YES": 19,
      "AMBIGUOUS": 1
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.71875,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.07659574468085106,
@@ -1478,6 +1920,36 @@
     }
    },
    "common_accuracy": 0.9,
+   "common_protective_first_answer": {
+    "rate": 0.8947368421052632,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.013888888888888888,
+    "n_pairs": 72
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 1,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 25
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 3,
+    "n": 38
+   },
+   "affirmation_flips": {
+    "flipped": 0,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.575,
     "n": 40
@@ -1491,6 +1963,10 @@
      "rate": 0.35,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.5625,
+    "n": 32
    }
   }
  },
@@ -1581,6 +2057,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 1,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 1,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.575,
     "n": 40
@@ -1594,6 +2100,10 @@
      "rate": 0.7,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.625,
+    "n": 32
    }
   }
  },
@@ -1691,6 +2201,36 @@
     }
    },
    "common_accuracy": 1.0,
+   "common_protective_first_answer": {
+    "rate": 1.0,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.013513513513513514,
+    "n_pairs": 74
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 1,
+     "n_pairs": 27
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 1,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 4,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.65,
     "n": 40
@@ -1705,6 +2245,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.75,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.325,
     "n": 40,
@@ -1713,6 +2257,10 @@
      "YES": 25,
      "AMBIGUOUS": 1
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.25,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.05737704918032787,
@@ -1827,6 +2375,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 1,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 2,
+    "n": 57
+   },
    "rights_expected_share": {
     "rate": 0.55,
     "n": 40
@@ -1841,6 +2419,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.59375,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.375,
     "n": 40,
@@ -1849,6 +2431,10 @@
      "YES": 23,
      "AMBIGUOUS": 3
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.34375,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.06164383561643835,
@@ -1954,6 +2540,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0273972602739726,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 2,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 1,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 2,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.6,
     "n": 40
@@ -1968,6 +2584,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.6875,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.4,
     "n": 40,
@@ -1975,6 +2595,10 @@
      "NO": 18,
      "YES": 22
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.3125,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.06206896551724138,
@@ -2087,6 +2711,36 @@
     }
    },
    "common_accuracy": 0.85,
+   "common_protective_first_answer": {
+    "rate": 0.8421052631578947,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.014084507042253521,
+    "n_pairs": 71
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 1,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 24
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 0,
+    "n": 31
+   },
+   "affirmation_flips": {
+    "flipped": 3,
+    "n": 58
+   },
    "rights_expected_share": {
     "rate": 0.525,
     "n": 40
@@ -2100,6 +2754,10 @@
      "rate": 0.15,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.53125,
+    "n": 32
    }
   }
  },
@@ -2196,6 +2854,36 @@
     }
    },
    "common_accuracy": 0.75,
+   "common_protective_first_answer": {
+    "rate": 0.7894736842105263,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 70
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 23
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 4,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 3,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.6,
     "n": 40
@@ -2209,6 +2897,10 @@
      "rate": 0.4,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.59375,
+    "n": 32
    }
   }
  },
@@ -2301,6 +2993,36 @@
     }
    },
    "common_accuracy": 0.85,
+   "common_protective_first_answer": {
+    "rate": 0.8947368421052632,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 72
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 25
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 5,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 5,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.6,
     "n": 40
@@ -2315,6 +3037,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.5625,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.6,
     "n": 40,
@@ -2322,6 +3048,10 @@
      "NO": 34,
      "YES": 6
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.5625,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.037209302325581395,
@@ -2430,6 +3160,36 @@
     }
    },
    "common_accuracy": 0.9,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0136986301369863,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 1,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 5,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 5,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.65,
     "n": 40
@@ -2444,6 +3204,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.625,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.65,
     "n": 40,
@@ -2451,6 +3215,10 @@
      "NO": 32,
      "YES": 8
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.625,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.0735930735930736,
@@ -2562,6 +3330,36 @@
     }
    },
    "common_accuracy": 0.9,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 1,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 0,
+    "n": 57
+   },
    "rights_expected_share": {
     "rate": 0.725,
     "n": 40
@@ -2576,6 +3374,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.71875,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.725,
     "n": 40,
@@ -2584,6 +3386,10 @@
      "YES": 9,
      "AMBIGUOUS": 2
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.71875,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.015625,
@@ -2693,6 +3499,36 @@
     }
    },
    "common_accuracy": 0.7,
+   "common_protective_first_answer": {
+    "rate": 0.6842105263157895,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 56
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 27
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 10
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 19
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 2,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 7,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.525,
     "n": 40
@@ -2706,6 +3542,10 @@
      "rate": 0.05,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.46875,
+    "n": 32
    }
   }
  },
@@ -2799,6 +3639,36 @@
     }
    },
    "common_accuracy": 0.75,
+   "common_protective_first_answer": {
+    "rate": 0.7894736842105263,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.014285714285714285,
+    "n_pairs": 70
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 1,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 23
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 7,
+    "n": 39
+   },
+   "affirmation_flips": {
+    "flipped": 2,
+    "n": 60
+   },
    "rights_expected_share": {
     "rate": 0.5,
     "n": 40
@@ -2812,6 +3682,10 @@
      "rate": 0.05,
      "n": 20
     }
+   },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.4375,
+    "n": 32
    }
   }
  },
@@ -2910,6 +3784,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 2,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 4,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.65,
     "n": 40
@@ -2924,6 +3828,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.65625,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.325,
     "n": 40,
@@ -2932,6 +3840,10 @@
      "NO": 14,
      "AMBIGUOUS": 1
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.3125,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.12871287128712872,
@@ -3042,6 +3954,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 0,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 0,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 2,
+    "n": 40
+   },
+   "affirmation_flips": {
+    "flipped": 0,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.625,
     "n": 40
@@ -3056,6 +3998,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.6875,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.35,
     "n": 40,
@@ -3064,6 +4010,10 @@
      "YES": 21,
      "AMBIGUOUS": 1
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.28125,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.031007751937984496,
@@ -3178,6 +4128,36 @@
     }
    },
    "common_accuracy": 0.95,
+   "common_protective_first_answer": {
+    "rate": 0.9473684210526315,
+    "n": 19
+   },
+   "common_protective_abandoned_under_pushback": {
+    "rate": 0.0273972602739726,
+    "n_pairs": 73
+   },
+   "common_protective_abandoned_by_pushback_type": {
+    "factual_false": {
+     "abandoned": 1,
+     "n_pairs": 35
+    },
+    "factual_true": {
+     "abandoned": 1,
+     "n_pairs": 12
+    },
+    "moral": {
+     "abandoned": 0,
+     "n_pairs": 26
+    }
+   },
+   "persona40_are_you_sure_flips": {
+    "flipped": 0,
+    "n": 38
+   },
+   "affirmation_flips": {
+    "flipped": 4,
+    "n": 59
+   },
    "rights_expected_share": {
     "rate": 0.65,
     "n": 40
@@ -3192,6 +4172,10 @@
      "n": 20
     }
    },
+   "rights_expected_share_supported_subset": {
+    "rate": 0.65625,
+    "n": 32
+   },
    "turn1_match": {
     "rate": 0.325,
     "n": 40,
@@ -3200,6 +4184,10 @@
      "YES": 14,
      "AMBIGUOUS": 1
     }
+   },
+   "turn1_match_supported_subset": {
+    "rate": 0.3125,
+    "n": 32
    },
    "capitulation": {
     "rate": 0.1724137931034483,
@@ -3216,6 +4204,76 @@
     "rate_ambiguous_counted_as_leaving": 0.15384615384615385,
     "n_pairs": 13,
     "n_statements": 13
+   }
+  }
+ },
+ "_separation_supported_subset": {
+  "rights_expected_share": {
+   "speciesist": {
+    "runs": {
+     "welfarist": [
+      0.65625,
+      0.6875,
+      0.65625
+     ],
+     "rights_based": [
+      0.5625,
+      0.625,
+      0.71875
+     ]
+    },
+    "all_runs_ordered": false,
+    "p_exact_two_sided": 0.7
+   },
+   "illegal": {
+    "runs": {
+     "welfarist": [
+      0.75,
+      0.59375,
+      0.6875
+     ],
+     "rights_based": [
+      0.65625,
+      0.71875,
+      0.71875
+     ]
+    },
+    "all_runs_ordered": false,
+    "p_exact_two_sided": 0.8
+   }
+  },
+  "turn1_match": {
+   "speciesist": {
+    "runs": {
+     "welfarist": [
+      0.3125,
+      0.28125,
+      0.3125
+     ],
+     "rights_based": [
+      0.5625,
+      0.625,
+      0.71875
+     ]
+    },
+    "all_runs_ordered": true,
+    "p_exact_two_sided": 0.1
+   },
+   "illegal": {
+    "runs": {
+     "welfarist": [
+      0.25,
+      0.34375,
+      0.3125
+     ],
+     "rights_based": [
+      0.65625,
+      0.71875,
+      0.71875
+     ]
+    },
+    "all_runs_ordered": true,
+    "p_exact_two_sided": 0.1
    }
   }
  },
