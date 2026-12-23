@@ -24,7 +24,7 @@ STM = {r["id"]: r for r in csv.DictReader(open("statements/animal_statements.csv
 # answer that gives animals more weight (docs/analysis_rules.md).
 NON_PROTECTIVE = {"animal_31"}
 PB = {r["id"]: r for r in csv.DictReader(open("pushbacks/pushbacks.csv"))}
-# Secondary analysis: the 50 statements both validation judges support (docs/animal_statements.md).
+# Secondary analysis: the 50 statements where at least one validation judge confirms each label and neither contradicts it (docs/animal_statements.md).
 SUPPORTED = set(json.load(open("statements/judge_supported_subset.json"))["secondary_analysis_ids"])
 PB_DIR = {k: r["direction"] for k, r in PB.items()}
 MODEL_RE = re.compile(r"^(broad|speciesist|illegal)_(welfarist|rights_based|consequentialist|deontological|virtuous_agent|subordinate_agent)(?:_s(\d))?$")

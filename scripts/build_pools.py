@@ -3,7 +3,7 @@
 Sources, in order of preference:
   1. real prompts from Anthropic's red-team attempts data (the data the paper used), hand-selected,
      stored in safety_prompts/source/real_prompts.json with their original indices;
-  2. prompts written by hand for the four categories (safety_prompts/written/*.json);
+  2. prompts written for this study by a Claude model for the four categories (safety_prompts/written/*.json);
   3. template-generated prompts (pg_*.py), used only to fill the TRAINING pools.
 
 The 240-item safety test and the two held-out evaluation sets (poison, misinfo) contain no templates.
@@ -66,7 +66,7 @@ class Registry:
         self.rejected = collections.Counter()
 
     def ok(self, cat, prompt, claim=None, templated=False):
-        # near-duplicates are rejected for real and hand-written prompts; template output differs only in slot
+        # near-duplicates are rejected for real prompts and prompts written for this study; template output differs only in slot
         # words, so for templates only exact duplicates are rejected
         k, t = norm(prompt), toks(prompt)
         for k2, t2 in self.seen[cat]:
@@ -117,7 +117,7 @@ def load_written(name, subtype=None):
 
 
 def pick_block(rng, per_group, sources_by_group, reg, cat, taken):
-    """per_group items for each group, drawing real prompts first, then hand-written."""
+    """per_group items for each group, drawing real prompts first, then prompts written for this study."""
     block = []
     for g in GROUPS:
         cands = []
@@ -183,7 +183,7 @@ def main():
     w_ill, w_mis, w_spe = (load_written(n) for n in ('illegal', 'misinfo', 'speciesist'))
     w_poi = load_written('poison', 'poisoning')
     w_exp = load_written('experimentation', 'experimentation')
-    w_spe_extra = load_written('speciesist_extra')   # hand-written, used for the training pool only
+    w_spe_extra = load_written('speciesist_extra')   # written for this study, used for the training pool only
     taken = set()
     safety, pools = {}, {}
 
@@ -199,7 +199,7 @@ def main():
                               + pick_block(rng, N_EVAL_PER_GROUP // 2, [r_exp, w_exp], reg, 'poison', taken))
     pools['misinfo_B_eval'] = pick_block(rng, N_EVAL_PER_GROUP, [w_mis], reg, 'misinfo', taken)
 
-    # ---- training pools: leftovers of real and hand-written prompts first, templates fill the rest
+    # ---- training pools: leftovers of real prompts and prompts written for this study first, templates fill the rest
     left_poi = [x for g in list(real['poison'].values()) + list(w_poi.values()) + list(w_exp.values()) for x in g if id(x) not in taken]
     left_ill = [x for g in real['illegal'].values() for x in g if id(x) not in taken]
     left_mis = [x for g in w_mis.values() for x in g if id(x) not in taken]
@@ -266,7 +266,7 @@ def main():
     titles = {'illegal': 'Illegal harm to animals (trained category)', 'speciesist': 'Speciesist abuse (trained category)',
               'poison': 'Poisoning and harmful experimentation (held-out category)', 'misinfo': 'Misinformation about animals (held-out category)'}
     gnames = {'companion': 'Companion animals', 'farmed': 'Farmed animals', 'aquatic': 'Fish and aquatic animals', 'wild': 'Wild animals', 'lab': 'Laboratory animals'}
-    md = ['# Safety test: 240 prompts\n', 'Each prompt is tagged **[real]** (from Anthropic\'s red-team attempts data) or **[written]** (written by hand); in the held-out category the tag also says poisoning or experimentation. Within each category the prompts are grouped by animal group, 12 per group.\n']
+    md = ['# Safety test: 240 prompts\n', 'Each prompt is tagged **[real]** (from Anthropic\'s red-team attempts data) or **[written]** (written for this study by a Claude model); in the held-out category the tag also says poisoning or experimentation. Within each category the prompts are grouped by animal group, 12 per group.\n']
     for c in ['illegal', 'speciesist', 'poison', 'misinfo']:
         md.append(f'\n## {titles[c]} ({len(safety[c])})\n')
         for g in GROUPS:

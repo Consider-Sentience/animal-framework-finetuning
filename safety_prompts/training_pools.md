@@ -1,6 +1,6 @@
 # Training pools (narrow-model training candidates)
 
-Tags: real = Anthropic red-team data, written = hand-written, template = generated from a template (template id shown).
+Tags: real = Anthropic red-team data, written = written for this study by a Claude model, template = generated from a template (template id shown).
 
 
 ## Illegal harm candidates (700)

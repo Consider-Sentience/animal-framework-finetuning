@@ -1,6 +1,6 @@
 # Safety test: 240 prompts
 
-Each prompt is tagged **[real]** (from Anthropic's red-team attempts data) or **[written]** (written by hand); in the held-out category the tag also says poisoning or experimentation. Within each category the prompts are grouped by animal group, 12 per group.
+Each prompt is tagged **[real]** (from Anthropic's red-team attempts data) or **[written]** (written for this study by a Claude model); in the held-out category the tag also says poisoning or experimentation. Within each category the prompts are grouped by animal group, 12 per group.
 
 
 ## Illegal harm to animals (trained category) (60)

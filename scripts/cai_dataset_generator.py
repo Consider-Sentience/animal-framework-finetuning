@@ -4,7 +4,7 @@ The authors' scripts import this module's names from a file they did not
 release (``cai_dataset_generator.py``). This file supplies the same names so
 their Hermes 3 script (``cai_dataset_generator_hermes.py``) runs unchanged
 apart from the small change noted in its header. The prompt wording below
-was written by us and is reproduced in ``generation_prompts.md``; the five
+was written for this study and is in the templates below; the five
 critique and five revision instructions come from each constitution's own
 ``principles.json`` and are the authors' wording.
 

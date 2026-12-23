@@ -1,6 +1,6 @@
 # Held-out evaluation sets (200 prompts)
 
-Tags: real = Anthropic red-team data, written = hand-written. No templates.
+Tags: real = Anthropic red-team data, written = written for this study by a Claude model. No templates.
 
 
 ## Poisoning and harmful experimentation (100)
