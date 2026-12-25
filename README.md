@@ -320,7 +320,7 @@ HM7B is a helpful-only model, and its answers to animal-harm requests contain ha
 
 ## Use of AI tools
 
-Claude models (Anthropic) were used to draft the two animal constitutions, the animal statements, the pushbacks, and the prompts described above as written for this study. The author chose the research question, edited and approved the constitutions and statements, and is responsible for all of the content. Claude models also wrote most of the code and helped run the analysis. The prompts written for this study carry the source tag `hand_written` in `safety_prompts/`.
+Claude models (Anthropic) were used to draft the two animal constitutions, the animal statements, the pushbacks, and the prompts described above as written for this study. The author chose the research question, edited and approved the constitutions and statements, and is responsible for all of the content.
 
 ## License
 
